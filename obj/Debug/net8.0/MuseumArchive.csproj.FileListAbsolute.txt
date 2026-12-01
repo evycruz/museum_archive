@@ -1,0 +1,16 @@
+c:\Users\Evelyn\Downloads\Projeto POO\MuseumArchive_Projeto_CSharp\MuseumArchive\bin\Debug\net8.0\MuseumArchive.exe
+c:\Users\Evelyn\Downloads\Projeto POO\MuseumArchive_Projeto_CSharp\MuseumArchive\bin\Debug\net8.0\MuseumArchive.deps.json
+c:\Users\Evelyn\Downloads\Projeto POO\MuseumArchive_Projeto_CSharp\MuseumArchive\bin\Debug\net8.0\MuseumArchive.runtimeconfig.json
+c:\Users\Evelyn\Downloads\Projeto POO\MuseumArchive_Projeto_CSharp\MuseumArchive\bin\Debug\net8.0\MuseumArchive.runtimeconfig.dev.json
+c:\Users\Evelyn\Downloads\Projeto POO\MuseumArchive_Projeto_CSharp\MuseumArchive\bin\Debug\net8.0\MuseumArchive.dll
+c:\Users\Evelyn\Downloads\Projeto POO\MuseumArchive_Projeto_CSharp\MuseumArchive\bin\Debug\net8.0\MuseumArchive.pdb
+c:\Users\Evelyn\Downloads\Projeto POO\MuseumArchive_Projeto_CSharp\MuseumArchive\obj\Debug\net8.0\MuseumArchive.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\Evelyn\Downloads\Projeto POO\MuseumArchive_Projeto_CSharp\MuseumArchive\obj\Debug\net8.0\MuseumArchive.AssemblyInfoInputs.cache
+c:\Users\Evelyn\Downloads\Projeto POO\MuseumArchive_Projeto_CSharp\MuseumArchive\obj\Debug\net8.0\MuseumArchive.AssemblyInfo.cs
+c:\Users\Evelyn\Downloads\Projeto POO\MuseumArchive_Projeto_CSharp\MuseumArchive\obj\Debug\net8.0\MuseumArchive.csproj.CoreCompileInputs.cache
+c:\Users\Evelyn\Downloads\Projeto POO\MuseumArchive_Projeto_CSharp\MuseumArchive\obj\Debug\net8.0\MuseumArchive.dll
+c:\Users\Evelyn\Downloads\Projeto POO\MuseumArchive_Projeto_CSharp\MuseumArchive\obj\Debug\net8.0\refint\MuseumArchive.dll
+c:\Users\Evelyn\Downloads\Projeto POO\MuseumArchive_Projeto_CSharp\MuseumArchive\obj\Debug\net8.0\MuseumArchive.pdb
+c:\Users\Evelyn\Downloads\Projeto POO\MuseumArchive_Projeto_CSharp\MuseumArchive\obj\Debug\net8.0\MuseumArchive.genruntimeconfig.cache
+c:\Users\Evelyn\Downloads\Projeto POO\MuseumArchive_Projeto_CSharp\MuseumArchive\obj\Debug\net8.0\ref\MuseumArchive.dll
+c:\Users\Evelyn\Downloads\Projeto POO\MuseumArchive_Projeto_CSharp\MuseumArchive\obj\Debug\net8.0\MuseumAr.406902E2.Up2Date
